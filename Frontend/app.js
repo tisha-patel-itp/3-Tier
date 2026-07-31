@@ -37,7 +37,7 @@ app.post("/save", async (req, res) => {
 
 });
 
-app.listen(80, () => {
+app.listen(8080,"0.0.0.0", () => {
 
     console.log("Frontend running on Port 80");
 
